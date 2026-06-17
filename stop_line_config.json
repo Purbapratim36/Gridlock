@@ -1,0 +1,18 @@
+{
+  "stop_line": {
+    "x1": 1108,
+    "y1": 295,
+    "x2": 167,
+    "y2": 295
+  },
+  "camera_id": "CAM_1",
+  "confidence_threshold": 0.6,
+  "fine_schedule": {
+    "red_light": 1500,
+    "no_helmet": 1000
+  },
+  "plate_buffer_size": 10,
+  "sharpest_crops_to_ocr": 3,
+  "replay_file": null,
+  "video_device": 0
+}
